@@ -8,10 +8,10 @@ def parse_args():
         epilog="""
 Exemplos:
   # Contagem básica
-  python traffic_monitor.py --video intersection.mp4 --start-datetime "2024-01-15 14:30:00"
+  python main.py --video intersection.mp4 --start-datetime "2024-01-15 14:30:00"
 
   # Com vídeo de saída e modelo customizado
-  python traffic_monitor.py \\
+  python main.py \\
       --video intersection.mp4 \\
       --start-datetime "2024-01-15 14:30:00" \\
       --output-dir results \\
@@ -20,7 +20,7 @@ Exemplos:
       --conf 0.4
 
   # Linhas customizadas
-  python traffic_monitor.py \\
+  python main.py \\
       --video intersection.mp4 \\
       --start-datetime "2024-01-15 14:30:00" \\
       --lines "1:125,435:1100,445" "3:845,315:340,305"

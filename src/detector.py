@@ -23,7 +23,7 @@ class VehicleDetector:
             frame,
             persist=True,
             tracker='bytetrack.yaml',
-            classes=list(VEHICLE_CLASS_IDS.keys()),
+            classes=VEHICLE_CLASS_IDS,
             conf=self.conf,
             verbose=False,
         )
